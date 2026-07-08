@@ -1,4 +1,4 @@
-# POLYGON_WIDTH : Raster-Based Dimension Estimation Engine
+# GeoMeasure : Raster-Based Dimension Estimation Engine
 
 A full-stack geospatial application designed to ingest raw TIFF datasets, extract structural metadata, and provide high-precision distance and measurement analytics through an interactive web interface.
 
